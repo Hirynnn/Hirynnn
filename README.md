@@ -1,15 +1,16 @@
-<h1>
-  <img src="https://raw.githubusercontent.com/Hirynnn/Hirynnn/main/tenor.gif" height="48" alt="" align="center" />
-  Vitor Araujo Aguiar
-</h1>
+<img src="https://raw.githubusercontent.com/Hirynnn/Hirynnn/main/tenor.gif" width="260" alt="" align="right" />
+
+# Vitor Araujo Aguiar
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desenvolvedor+de+Software+J%C3%BAnior;Full+Stack+%7C+Mobile+%7C+Power+Platform" alt="Desenvolvedor de Software Júnior" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Desenvolvedor+de+Software+J%C3%BAnior;Full+Stack+%7C+Mobile+%7C+Power+Platform" alt="Desenvolvedor de Software Júnior" />
 </p>
 
 Estudante de Sistemas de Informação na FAETERJ Paracambi (formatura em dezembro de 2026), de Nova Iguaçu, RJ. Estagiei por dois anos em Transformação Tecnológica nos Médicos Sem Fronteiras, onde desenvolvi aplicações internas, automações com Power Apps e Power Automate e dashboards em Power BI.
 
 Busco minha primeira vaga como desenvolvedor júnior (Full Stack, Mobile ou Power Platform), no Rio de Janeiro ou remoto.
+
+<br clear="right" />
 
 ## Tecnologias
 

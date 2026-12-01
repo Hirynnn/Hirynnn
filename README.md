@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desenvolvedor+de+Software+J%C3%BAnior;Full+Stack+%7C+Mobile+%7C+Power+Platform" alt="Desenvolvedor de Software Júnior" />
 </p>
 
-Sou o Vitor, desenvolvedor de Nova Iguaçu (RJ), formando em Sistemas de Informação pela FAETERJ Paracambi em dezembro de 2026. Estagiei por dois anos em Transformação Tecnológica nos Médicos Sem Fronteiras, onde desenvolvi e mantive aplicações internas em JavaScript, React e Node.js para automatizar atividades das equipes.
+Sou o Vitor, desenvolvedor full stack, formando em Sistemas de Informação pela FAETERJ Paracambi em dezembro de 2026. Estagiei por dois anos em Transformação Tecnológica nos Médicos Sem Fronteiras, onde desenvolvi e mantive aplicações internas em JavaScript, React e Node.js para automatizar atividades das equipes.
 
 Trabalho com TypeScript, React, Node.js e NestJS no desenvolvimento web, com React Native e Flutter no mobile, e com PostgreSQL, MySQL, Prisma e Docker no back-end e na infraestrutura. Nos meus projetos, faço o ciclo completo: modelo de dados, API REST com autenticação JWT, interface, testes e deploy. Também tenho projetos em Python/FastAPI e em C#/.NET.
 

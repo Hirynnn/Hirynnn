@@ -43,5 +43,5 @@ Procuro minha primeira vaga como desenvolvedor júnior (Full Stack ou Mobile), n
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Hirynnn/Hirynnn/main/tenor1.gif" width="260" alt="" />
+  <img src="https://raw.githubusercontent.com/Hirynnn/Hirynnn/main/tenor11.gif" width="260" alt="" />
 </p>
